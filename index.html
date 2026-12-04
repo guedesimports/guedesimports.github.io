@@ -24,7 +24,7 @@ header{position:sticky;top:0;z-index:11;background:#fff;border-bottom:1px solid 
 .cartbtn{position:relative;background:none;border:0;cursor:pointer;padding:6px;color:var(--fg)}
 .cartbtn svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block}
 .cartbtn b{position:absolute;top:-2px;right:-4px;background:var(--blue);color:#fff;font-size:.68rem;min-width:18px;height:18px;line-height:18px;text-align:center;border-radius:9px}
-.search{width:100%;padding:13px 14px;border:2px solid var(--blue);background:#fff;color:var(--fg);font:400 1rem system-ui,sans-serif;border-radius:0}
+.search{width:100%;padding:13px 14px;border:2px solid #000;background:#fff;color:var(--fg);font:400 1rem system-ui,sans-serif;border-radius:0}
 .search::placeholder{color:#6b7280}
 .info{background:#fff;border-block:1px solid var(--line)}
 .info .wrap{display:grid}
@@ -92,7 +92,7 @@ mark{background:#ffe9a8;color:#111;padding:0 3px}
 .steps{grid-template-columns:repeat(3,1fr)}
 }
 
-.top{background:#000;color:#fff;font-size:.85rem;text-transform:uppercase;padding:10px 0;padding-top:calc(10px + env(safe-area-inset-top,0px));overflow:hidden;text-align:left;letter-spacing:0}
+.top{background:#fff;color:#000;border-bottom:1px solid var(--line);font-weight:700;font-size:.85rem;text-transform:uppercase;padding:10px 0;padding-top:calc(10px + env(safe-area-inset-top,0px));overflow:hidden;text-align:left;letter-spacing:0}
 .mq{display:flex;gap:0;width:max-content;white-space:nowrap;animation:mq 40s linear infinite}
 .mq span{padding-right:48px}
 @keyframes mq{to{transform:translateX(-50%)}}
@@ -106,7 +106,7 @@ mark{background:#ffe9a8;color:#111;padding:0 3px}
 .hb .cartbtn{justify-self:end}
 .sw{display:flex;padding-bottom:12px}
 .sw .search{flex:1;min-width:0;border-right:0}
-.sb{width:56px;background:#dcdfe3;border:2px solid var(--blue);border-left:0;cursor:pointer;color:#555;display:flex;align-items:center;justify-content:center}
+.sb{width:56px;background:#dcdfe3;border:2px solid #000;border-left:0;cursor:pointer;color:#555;display:flex;align-items:center;justify-content:center}
 .mn{display:grid;padding-bottom:8px}.mn[hidden]{display:none}
 .mn a{padding:11px 0;border-top:1px solid var(--line);text-decoration:none;font-weight:600}
 .bn{padding:40px 0 0;overflow:hidden;background:#fff}
@@ -120,12 +120,22 @@ mark{background:#ffe9a8;color:#111;padding:0 3px}
 .im.fall{background:linear-gradient(180deg,#fff 0%,#f3f5f8 100%);overflow:hidden}
 .im.fall img{position:absolute;left:50%;top:84%;width:115%;max-width:none;height:auto;transform:translate(-50%,-50%) rotate(-10deg);filter:drop-shadow(0 0 1px rgba(0,0,0,.2)) drop-shadow(0 16px 22px rgba(20,40,80,.16))}
 .thumb{border:1px solid var(--line)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.banners{padding:16px 0 0;background:#fff}
+.car{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.car::-webkit-scrollbar{display:none}
+.car img{flex:0 0 88%;width:88%;height:auto;display:block;scroll-snap-align:start}
+.dots{display:flex;justify-content:center;gap:4px;padding:6px 0 0}
+.dots button{width:22px;height:22px;border:0;background:none;padding:0;cursor:pointer;position:relative}
+.dots button::after{content:"";position:absolute;inset:6px;border-radius:50%;background:#c5cad1}
+.dots button[aria-current="true"]::after{background:#000}
+@media(min-width:720px){.car{gap:20px}.car img{flex:0 0 calc(50% - 10px);width:calc(50% - 10px)}.dots{display:none}}
 .how{border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
 <a class="skip" href="#topo">Ir para o conteúdo</a>
-<div class="top"><div class="mq"><span>ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span></div></div>
+<div class="top"><div class="mq"><span>🚚 ENVIOS PARA TODO O BRASIL!</span><span aria-hidden="true">✅ POSTAMOS SUA COMPRA APÓS A CONFIRMAÇÃO</span><span aria-hidden="true">‼️ SOMENTE PRODUTOS IMPORTADOS/PREMIUM!</span><span aria-hidden="true">🚚 ENVIOS PARA TODO O BRASIL!</span><span aria-hidden="true">✅ POSTAMOS SUA COMPRA APÓS A CONFIRMAÇÃO</span><span aria-hidden="true">‼️ SOMENTE PRODUTOS IMPORTADOS/PREMIUM!</span><span aria-hidden="true">🚚 ENVIOS PARA TODO O BRASIL!</span><span aria-hidden="true">✅ POSTAMOS SUA COMPRA APÓS A CONFIRMAÇÃO</span><span aria-hidden="true">‼️ SOMENTE PRODUTOS IMPORTADOS/PREMIUM!</span><span aria-hidden="true">🚚 ENVIOS PARA TODO O BRASIL!</span><span aria-hidden="true">✅ POSTAMOS SUA COMPRA APÓS A CONFIRMAÇÃO</span><span aria-hidden="true">‼️ SOMENTE PRODUTOS IMPORTADOS/PREMIUM!</span></div></div>
 <div class="sub2"><button type="button" class="ar" id="pv" aria-label="Aviso anterior">&#8249;</button><span id="msg" aria-live="off">ATENDIMENTO DIRETO PELO WHATSAPP</span><button type="button" class="ar" id="nx" aria-label="Próximo aviso">&#8250;</button></div>
 <header>
   <div class="wrap">
@@ -138,7 +148,7 @@ mark{background:#ffe9a8;color:#111;padding:0 3px}
       </button>
     </div>
     <div class="sw">
-      <input class="search" id="q" type="search" placeholder="O que você está buscando?" aria-label="Buscar produto">
+      <input class="search" id="q" type="search" placeholder="Buscar" aria-label="Buscar produto">
       <button type="button" class="sb" id="sgo" aria-label="Buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg></button>
     </div>
     <nav class="mn" id="mn" aria-label="Menu principal" hidden>
@@ -153,15 +163,14 @@ mark{background:#ffe9a8;color:#111;padding:0 3px}
 </header>
 
 <main id="topo">
-<section class="bn">
+<section class="banners" aria-label="Destaques">
+  <h1 class="vh">Guedes Imports: moda masculina casual e esportiva</h1>
   <div class="wrap">
-    <div class="tx">
-      <h1>Bem-vindo<br>à Guedes<br>Imports</h1>
-      <p>Moda masculina casual e esportiva <b>para o seu dia a dia.</b></p>
+    <div class="car" id="car" role="region" aria-roledescription="carrossel" aria-label="Banners da loja. Arraste para o lado para ver o próximo." tabindex="0">
+      <img src="banner-boas-vindas.jpg" width="820" height="1000" alt="Sejam bem-vindos à Guedes Imports. Trabalhamos somente com produtos importados e premium.">
+      <img src="banner-envio.jpg" width="820" height="1000" alt="Enviamos para todo o Brasil. Qualidade garantida e segurança no envio, com rastreamento total." loading="lazy">
     </div>
-    <div class="im fall">
-      <img src="IMG_1851.jpeg" alt="Jaqueta corta-vento azul-marinho em destaque">
-    </div>
+    <div class="dots" id="dots"><button type="button" aria-label="Ver banner 1" aria-current="true"></button><button type="button" aria-label="Ver banner 2" aria-current="false"></button></div>
   </div>
 </section>
 
@@ -350,6 +359,11 @@ $('mn').addEventListener('click',function(e){if(e.target.tagName==='A')this.hidd
 $('sgo').addEventListener('click',function(){apply();$('produtos').scrollIntoView()});
 try{if(!localStorage.getItem('ck'))$('ck').hidden=false}catch(e){$('ck').hidden=false}
 $('ckok').addEventListener('click',function(){$('ck').hidden=true;try{localStorage.setItem('ck','1')}catch(e){}});
+var car=$('car'),dots=[].slice.call(document.querySelectorAll('#dots button'));
+function mark(){var i=car.scrollLeft>(car.children[1].offsetLeft-car.children[0].offsetLeft)/2?1:0;dots.forEach(function(d,k){d.setAttribute('aria-current',k===i?'true':'false')})}
+car.addEventListener('scroll',mark,{passive:true});
+dots.forEach(function(d,k){d.addEventListener('click',function(){var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;car.scrollTo({left:car.children[k].offsetLeft-car.children[0].offsetLeft,behavior:rm?'auto':'smooth'})})});
+mark();
 renderCart();apply();
 })();
 </script>
