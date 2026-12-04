@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Guedes Imports | Moda masculina</title>
 <meta name="description" content="Moda masculina casual e esportiva. Envio para todo o Brasil. Peça pelo WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%231a63d6'/><text x='50' y='70' font-size='64' font-weight='700' text-anchor='middle' fill='white'>G</text></svg>">
 <style>
 :root{--fg:#111418;--muted:#666d77;--surface:#fff;--line:#e3e6ea;--blue:#1a63d6;--blue-d:#144fae;color-scheme:light}
 *,*::before,*::after{box-sizing:border-box}
@@ -92,7 +93,8 @@ mark{background:#ffe9a8;color:#111;padding:0 3px}
 }
 
 .top{background:#000;color:#fff;font-size:.85rem;text-transform:uppercase;padding:10px 0;padding-top:calc(10px + env(safe-area-inset-top,0px));overflow:hidden;text-align:left;letter-spacing:0}
-.mq{display:flex;gap:48px;width:max-content;white-space:nowrap;animation:mq 22s linear infinite}
+.mq{display:flex;gap:0;width:max-content;white-space:nowrap;animation:mq 40s linear infinite}
+.mq span{padding-right:48px}
 @keyframes mq{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.mq{animation:none}}
 .sub2{background:#eee;color:#2a2d31;display:flex;align-items:center;justify-content:space-between;padding:6px 12px;font-size:.88rem;text-transform:uppercase;text-align:center}
@@ -123,7 +125,7 @@ mark{background:#ffe9a8;color:#111;padding:0 3px}
 </head>
 <body>
 <a class="skip" href="#topo">Ir para o conteúdo</a>
-<div class="top"><div class="mq"><span>ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span></div></div>
+<div class="top"><div class="mq"><span>ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span><span aria-hidden="true">ENVIAMOS PARA TODO O BRASIL!</span></div></div>
 <div class="sub2"><button type="button" class="ar" id="pv" aria-label="Aviso anterior">&#8249;</button><span id="msg" aria-live="off">ATENDIMENTO DIRETO PELO WHATSAPP</span><button type="button" class="ar" id="nx" aria-label="Próximo aviso">&#8250;</button></div>
 <header>
   <div class="wrap">
@@ -165,7 +167,7 @@ mark{background:#ffe9a8;color:#111;padding:0 3px}
 
 <section class="info" aria-label="Informações da loja">
   <div class="wrap">
-    <div><b>Entrega para todo o Brasil</b><span>Frete R$ 5,00 (motoboy) ou R$ 11,50 (Correios). Grátis acima de R$ 350,00</span></div>
+    <div><b>Entrega para todo o Brasil</b><span>Motoboy particular ou Correios. Valor do frete confirmado no WhatsApp. Frete grátis acima de R$ 350,00</span></div>
     <div><b>Arrependimento em até 7 dias</b><span>Conforme o Código de Defesa do Consumidor</span></div>
     <div><b>Pedido pelo WhatsApp</b><span>Tudo em uma única mensagem</span></div>
     <div><b>Atendimento direto</b><span>Tire dúvidas pelo WhatsApp</span></div>
@@ -220,7 +222,7 @@ mark{background:#ffe9a8;color:#111;padding:0 3px}
     <div style="margin-top:22px;">
       <p style="color:#fff;font-weight:700;letter-spacing:1px;">FORMAS DE PAGAMENTO</p>
       <p style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;color:#fff;">
-        <span>PIX</span><span>·</span><span>Cartão de crédito</span><span>·</span><span>Cartão de débito</span><span>·</span><span>Dinheiro</span>
+        <span>PIX</span><span>·</span><span>Cartão de crédito</span><span>·</span><span>Dinheiro</span>
       </p>
     </div>
     <!-- Quando abrir o MEI, troque a linha abaixo por: razão social, CNPJ e endereço completo -->
@@ -282,12 +284,6 @@ var P=[
 ['Óculos de sol','acessorios','u','glasses',OC],['Óculos aviador','acessorios','u','glasses',OC],['Óculos quadrado','acessorios','u','glasses',OC],
 ['Kit meias','intimas','u','sock',KM],['Kit meias cano alto','intimas','u','sock',KM],['Kit meias esportivas','intimas','u','sock',KM],['Kit cuecas boxer','intimas','v','boxer']
 ];
-/* PREÇOS DE EXEMPLO (provisórios). Troque pelos valores reais de cada peça. O parcelamento em 12x é calculado sozinho. */
-var EXEMPLO={'Camiseta básica':'R$ 59,90','Camiseta oversized':'R$ 79,90','Camisa polo':'R$ 89,90','Camisa dry fit':'R$ 69,90','Regata dry fit':'R$ 49,90',
-'Calça jeans':'R$ 149,90','Calça alfaiataria':'R$ 159,90','Calça jogador':'R$ 129,90',
-'Short premium':'R$ 89,90','Short jeans':'R$ 99,90','Short jogador':'R$ 79,90','Short alfaiataria':'R$ 99,90',
-'Jaqueta corta-vento':'R$ 169,90','Jaqueta moletom':'R$ 179,90','Jaqueta jeans':'R$ 199,90','Jaqueta bomber':'R$ 189,90','Casaco':'R$ 229,90'};
-Object.keys(EXEMPLO).forEach(function(k){if(!PRICES[k])PRICES[k]=EXEMPLO[k]});
 var $=function(i){return document.getElementById(i)};
 var grid=$('grid'),filtersEl=$('filters'),q=$('q'),count=$('count'),empty=$('empty'),current='todos';
 function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
